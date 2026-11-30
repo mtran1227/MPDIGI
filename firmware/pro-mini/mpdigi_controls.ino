@@ -3,15 +3,15 @@
 
 // MPDIGI Pro Mini control firmware
 // I2C slave interface for the ESP32-CAM.
-// NOTE: Verify the five control pin definitions against the final physical wiring.
+// Control pin mapping follows the final MPDIGI schematic.
 
 #define PRO_MINI_ADDRESS 0x21
 
-#define SHUTTER_PIN       4
-#define MODE_PIN          5
-#define ENCODER_CLK_PIN   2
-#define ENCODER_DT_PIN    3
-#define ENCODER_SW_PIN    6
+#define MODE_PIN          2
+#define ENCODER_CLK_PIN   3
+#define ENCODER_DT_PIN    4
+#define ENCODER_SW_PIN    5
+#define SHUTTER_PIN       6
 
 // Event bits - must match the ESP32-CAM firmware.
 #define SHUTTER_EVENT   0x01
