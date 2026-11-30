@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Arduino build output
+build/
+*.elf
+*.hex
+*.eep
+*.map
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.platformio/
+
+# Arduino IDE
+*.ino.cpp
+arduino_build_*/
+arduino_cache_*/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# CLion / JetBrains
+.idea/
+*.iml
+
+# General temporary files
+*.tmp
+*.temp
+*.log
+*~
+*.swp
+*.swo
+
+# Python caches/scripts used for tooling
+__pycache__/
+*.py[cod]
+
+# Environment / local configuration
+.env
+.env.*
+!.env.example
