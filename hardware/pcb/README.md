@@ -1,13 +1,38 @@
-# PCB Files
+# MPDIGI PCB Fabrication Files
 
-This folder contains the MPDIGI PCB design and fabrication exports.
+This directory contains the fabrication outputs exported for the MPDIGI PCB.
 
-## Fabrication Package
+## Gerber Layers
 
-Add the exported PCB package here:
+| File | Layer / Purpose |
+| --- | --- |
+| `Gerber_TopLayer.GTL` | Top copper |
+| `Gerber_BottomLayer.GBL` | Bottom copper |
+| `Gerber_TopSolderMaskLayer.GTS` | Top solder mask |
+| `Gerber_BottomSolderMaskLayer.GBS` | Bottom solder mask |
+| `Gerber_TopPasteMaskLayer.GTP` | Top solder paste |
+| `Gerber_BottomPasteMaskLayer.GBP` | Bottom solder paste |
+| `Gerber_TopSilkscreenLayer.GTO` | Top silkscreen |
+| `Gerber_BottomSilkscreenLayer.GBO` | Bottom silkscreen |
+| `Gerber_BoardOutlineLayer.GKO` | PCB board outline |
+| `Gerber_DrillDrawingLayer.GDD` | Drill drawing |
+| `Gerber_DocumentLayer.GDL` | Fabrication/documentation layer |
 
-`MPDIGI_PCB.zip`
+## Drill Files
 
-The ZIP should remain intact so it can be uploaded directly to a PCB fabrication service.
+| File | Purpose |
+| --- | --- |
+| `Drill_PTH_Through.DRL` | Plated through-hole drill data |
+| `Drill_PTH_Through_Via.DRL` | Plated via drill data |
+| `Drill_NPTH_Through.DRL` | Non-plated through-hole drill data |
 
-Gerber/fabrication files can also be extracted into a dedicated revision folder later if needed.
+## Manufacturing / Test Files
+
+- `FlyingProbeTesting.json` — flying-probe electrical test data exported with the PCB package.
+- `How-to-order-PCB.txt` — ordering information included with the fabrication export.
+
+## Fabrication
+
+These files are the manufacturing outputs for the board. When ordering the PCB, package the fabrication files in this directory into a ZIP and upload that archive to the selected PCB manufacturer.
+
+The electrical design corresponding to this PCB is documented in `../wiring/MPDIGI_SCHEMATIC.pdf`.
